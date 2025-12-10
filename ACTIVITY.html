@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Forms in HTML</title>
+    </head>
+    <body>
+      <form>
+        <fieldset>
+            <legend>
+                <h1>personal details</h1>
+            </legend>
+
+            <label> First Name:</label>
+            <input type="text" placeholder="enter your first name"> <br><br>
+
+            <label> Last Name:</label>
+            <input type="text" placeholder="enter your last name"> <br><br>
+
+            <label> Email: </label>
+            <input type="email" placeholder="enter email"> <br><br>
+
+            <label> password </label>
+            <input type="password" id="password" name="password"> <br><br>
+
+            <label> Gender: </label><br>
+            <input type="radio" id="female" name="FAV_language" value="female">
+            <label for="female">female</label><br>
+            <input type="radio" id="male" name="FAV_language" value="male">
+            <label for="male">male</label><br>
+            
+            <label> Skills</label><br>
+            <input type="checkbox" id="designer" value="designer">
+            <label>designer</label><br>
+            <input type="checkbox" id="developer" value="developer">
+            <label>developer</label><br>
+            <input type="checkbox" id="leadership" value="leadership">
+            <label>leadership</label><br>
+
+            <br><br>
+
+            <label>Choose your birthday:</label>
+            <input type="date"> <br><br>
+
+            <label>Address:</label><br>
+            <textarea rows="5" cols="50" name="description" id="Address"></textarea> <br>
+            <br><br>
+
+            <center>
+              <button type="button">Submit</button>
+              <button type="button">Clear</button>
+              <button type="button">Reset</button>
+            </center>
+
+
+        </fieldset>
+      </form>
+    </body>
+</html>
